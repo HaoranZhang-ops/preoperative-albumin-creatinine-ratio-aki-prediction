@@ -1,0 +1,27 @@
+Variable,SDPH_Column,INSPIRE_Column,Unit,Type
+age,年龄,age,years,Continuous
+sex_female,性别,sex,N/A,Categorical
+bmi,(体重)/(身高/100)^2,weight/(height/100)^2,kg/m2,Continuous
+alb_cr_ratio,(术前last白蛋白/10)/(术前last肌酐/88.4),last_albumin/last_creatinine,g/dL ÷ mg/dL,Continuous
+aptt,术前last活化部分凝血活酶时间,last_aptt,seconds,Continuous
+glucose,术前last葡萄糖,last_glucose,mmol/L,Continuous
+hb,术前last血红蛋白/10,last_hb,g/dL,Continuous
+hct,术前last红细胞压积,last_hct,%,Continuous
+lymphocyte,术前last淋巴细胞,last_lymphocyte*last_wbc/100,10^9/L,Continuous
+ptinr,术前last国际标准化比值,last_ptinr,N/A,Continuous
+Neutrophil,术前last中性粒细胞,last_seg*last_wbc/100,10^9/L,Continuous
+total_bilirubin,术前last总胆红素,last_total_bilirubin,mg/dL,Continuous
+hypertension,高血压,hypertension,N/A,Categorical
+diabetes,糖尿病,diabetes,N/A,Categorical
+coronaryheartdisease,冠心病,coronaryheartdisease,N/A,Categorical
+myocardialinfarction,心肌梗死,myocardialinfarction,N/A,Categorical
+stroke,脑卒中,stroke,N/A,Categorical
+peripheralvasculardisease,外周血管疾病,peripheralvasculardisease,N/A,Categorical
+copd,COPD,copd,N/A,Categorical
+acei,术前ACEI类药物,acei,N/A,Categorical
+arb,术前ARB类药物,arb,N/A,Categorical
+betabloker,术前β受体阻滞剂,betabloker,N/A,Categorical
+calciumantagonist,术前钙通道阻滞剂,calciumantagonist,N/A,Categorical
+statin,术前他汀类药物,statin,N/A,Categorical
+diuretic,术前利尿剂,diuretic,N/A,Categorical
+antidiabeticdrug,术前口服降糖药+术前胰岛素,antidiabeticdrug,N/A,Categorical
